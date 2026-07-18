@@ -51,10 +51,6 @@
     ],
     "extraResources": [
       {
-        "from": "安装统计.xlsx",
-        "to": "安装统计.xlsx"
-      },
-      {
         "from": "build/ocr-data",
         "to": "ocr-data"
       }
